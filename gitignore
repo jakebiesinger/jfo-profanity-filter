@@ -1,0 +1,14 @@
+node_modules/
+dist/
+unpacked/
+staging/
+work/
+out/
+*.pak
+*.locres
+*.bnk
+*.wem
+*.wav
+*.log
+.DS_Store
+Thumbs.db

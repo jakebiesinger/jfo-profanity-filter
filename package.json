@@ -1,0 +1,21 @@
+{
+  "name": "jfo-profanity-filter",
+  "version": "1.0.0",
+  "description": "Automated subtitle (.locres) and Wwise voice audio (.bnk/.wem) profanity removal mod builder for Star Wars Jedi: Fallen Order (UE 4.21).",
+  "type": "module",
+  "bin": {
+    "jfo-profanity-filter": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test dist/tests/pipeline.test.js",
+    "start": "node dist/cli.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0"
+  }
+}
